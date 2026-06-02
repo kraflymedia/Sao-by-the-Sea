@@ -14,6 +14,13 @@
     <!-- Favicon -->
     <link rel="icon" href="logos/Logo.png" type="image/png">
 
+    <!-- Preconnect Google Fonts (Third Party Fallback) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Local self-hosted fonts -->
+    <link rel="stylesheet" href="fonts.css">
+
     <!-- CSS Stylesheet -->
     <link rel="stylesheet" href="styles-v2.css">
 </head>
@@ -47,7 +54,7 @@
         <div class="fullscreen-drawer">
             <!-- Header branding -->
             <div class="drawer-header">
-                <img src="logos/Logo.png" alt="SAO BY THE SEA Logo" class="drawer-logo">
+                <img src="logos/Logo.png" alt="SAO BY THE SEA Logo" class="drawer-logo" width="692" height="693" loading="eager">
             </div>
 
             <!-- Menu links with elegant gold index numbering -->
@@ -108,7 +115,7 @@
         <div class="container nav-container">
             <!-- Left: Horizontal Capsule Logo -->
             <a href="#hero" class="nav-logo" id="navLogo">
-                <img src="logos/Logo.png" alt="SAO BY THE SEA Logo">
+                <img src="logos/Logo.png" alt="SAO BY THE SEA Logo" width="692" height="693" loading="lazy">
             </a>
 
             <!-- Center: Editorial Links (Desktop Only) -->
@@ -138,8 +145,7 @@
         <section class="hero" id="hero">
             <!-- Premium Static Background Sunset Image -->
             <div class="hero-image-wrapper">
-                <img src="Content%20Images/Entrance-1.jpg" alt="SAO by the Sea beachfront dining lounge at sunset"
-                    class="hero-bg-image">
+                <img src="Content%20Images/Entrance-1.webp" alt="SAO by the Sea beachfront dining lounge at sunset" class="hero-bg-image" width="1375" height="768" fetchpriority="high" loading="eager">
             </div>
 
             <div class="hero-overlay"></div>
@@ -230,8 +236,7 @@
         <section class="story" id="story">
             <!-- Full Bleed Cinematic Background Image -->
             <div class="story-bg-wrap">
-                <img src="Content%20Images/Seating%20and%20Sea.jpg"
-                    alt="SAO by the Sea beachfront dining lounge at sunset" class="story-bg-img">
+                <img src="Content%20Images/Seating%20and%20Sea.webp" alt="SAO by the Sea beachfront dining lounge at sunset" class="story-bg-img" width="2730" height="1536" loading="lazy">
             </div>
             <div class="story-overlay"></div>
 
@@ -266,9 +271,7 @@
                         <div class="experience-image-col">
                             <div class="experience-image-offset-wrap">
                                 <div class="experience-image-container arch-left">
-                                    <img src="Content%20Images/Seating%20and%20Sea.jpg"
-                                        alt="Fresh beachfront seafood dining experience at SAO BY THE SEA"
-                                        class="experience-img">
+                                    <img src="Content%20Images/beachfront_dining_setup.webp" alt="Tempting Vegetarian Paneer Tikka Sizzler at SAO BY THE SEA" class="experience-img" width="1024" height="1024" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -289,8 +292,7 @@
                         <div class="experience-image-col">
                             <div class="experience-image-offset-wrap">
                                 <div class="experience-image-container arch-right">
-                                    <img src="Content%20Images/Rooms-1.jpg"
-                                        alt="Luxury beachfront villa suites at SAO BY THE SEA" class="experience-img">
+                                    <img src="Content%20Images/Rooms-1.webp" alt="Luxury beachfront villa suites at SAO BY THE SEA" class="experience-img" width="1195" height="896" loading="lazy">
                                 </div>
                                 <a href="#booking" class="experience-spinning-badge"
                                     aria-label="Book your stay at SAO BY THE SEA">
@@ -306,7 +308,7 @@
                                         </text>
                                     </svg>
                                     <div class="spinning-badge-center">
-                                        <img src="logos/Logo.png" alt="SAO Logo Symbol">
+                                        <img src="logos/Logo.png" alt="SAO Logo Symbol" width="692" height="693" loading="lazy">
                                     </div>
                                 </a>
                             </div>
@@ -328,9 +330,7 @@
                         <div class="experience-image-col">
                             <div class="experience-image-offset-wrap">
                                 <div class="experience-image-container arch-left">
-                                    <img src="Content%20Images/Pool-1.jpg"
-                                        alt="Seaside celebrations and ambient events at SAO BY THE SEA"
-                                        class="experience-img celebrate-img">
+                                    <img src="Content%20Images/Pool-1.webp" alt="Seaside celebrations and ambient events at SAO BY THE SEA" class="experience-img celebrate-img" width="2390" height="1792" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -351,7 +351,7 @@
                         <div class="experience-image-col">
                             <div class="experience-image-offset-wrap">
                                 <div class="experience-image-container arch-right">
-                                    <video autoplay loop muted playsinline class="experience-img">
+                                    <video preload="metadata" autoplay loop muted playsinline webkit-playsinline class="experience-img">
                                         <source src="Content%20Videos/Activities.webm" type="video/webm">
                                         Your browser does not support the video tag.
                                     </video>
@@ -370,7 +370,7 @@
                                         </text>
                                     </svg>
                                     <div class="spinning-badge-center">
-                                        <img src="logos/Logo.png" alt="SAO Logo Symbol">
+                                        <img src="logos/Logo.png" alt="SAO Logo Symbol" width="692" height="693" loading="lazy">
                                     </div>
                                 </a>
                             </div>
@@ -409,9 +409,7 @@
 
                 <!-- Right: Full-Viewport Photographic Banner -->
                 <div class="cuisine-right reveal reveal-right">
-                    <img src="Content%20Images/Seating%20and%20Sea.jpg"
-                        alt="Signature luxury seafood platter and sunset cocktail by the beachfront at SAO by the Sea"
-                        class="cuisine-bg-img">
+                    <img src="Content%20Images/multi_national_cuisine.webp" alt="Classic resort continental dishes with wood-fired Margherita Pizza and Creamy Pasta at SAO by the Sea" class="cuisine-bg-img" width="1024" height="768" loading="lazy">
                 </div>
             </div>
         </section>
@@ -461,7 +459,7 @@
                         <div class="book-sheet" style="z-index: 11;">
                             <div class="page-side page-front food-cover-front book-cover">
                                 <div class="cover-title-wrap">
-                                    <img src="logos/Logo.png" class="cover-logo" alt="SAO Symbol">
+                                    <img src="logos/Logo.png" alt="SAO Symbol" class="cover-logo" width="692" height="693" loading="lazy">
                                     <p class="cover-subtitle">Volume I</p>
                                     <h3>THE CULINARY<br>JOURNAL</h3>
                                     <p class="cover-footer">SAO BY THE SEA</p>
@@ -617,14 +615,10 @@
                         <div class="book-sheet" style="z-index: 10;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="Content%20Images/seafood_platter.jpg" alt="Signature Seafood Platter">
+                                    <div class="collage-img-wrap collage-img-1"><img src="Content%20Images/seafood_platter.jpg" alt="Signature Seafood Platter" width="1024" height="1024" loading="lazy">
                                     </div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="Content%20Images/warm_soup.jpg" alt="Warm Healthy Soup"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=600"
-                                            alt="Elegant Salad Bowl"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="Content%20Images/warm_soup.webp" alt="Warm Healthy Soup" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=600" alt="Elegant Salad Bowl" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Artisan Salads &amp; Coastal Infused Soups</div>
                                 </div>
                             </div>
@@ -732,14 +726,9 @@
                         <div class="book-sheet" style="z-index: 9;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="Content%20Images/tandoori_platter.jpg"
-                                            alt="Tandoori Charred Chicken Platter"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="Content%20Images/veg_appetizers.jpg" alt="Indian Veg Appetizers"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?q=80&w=600"
-                                            alt="Crispy Rolls"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="Content%20Images/tandoori_platter.jpg" alt="Tandoori Charred Chicken Platter" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="Content%20Images/veg_appetizers.webp" alt="Indian Veg Appetizers" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?q=80&w=600" alt="Crispy Rolls" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Tandoori Charred Paneer Tikka &amp; Platters</div>
                                 </div>
                             </div>
@@ -870,15 +859,9 @@
                         <div class="book-sheet" style="z-index: 8;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600"
-                                            alt="Stir Fry Lotus Root"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?q=80&w=600"
-                                            alt="Loaded Nachos"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1579751626657-72bc17010498?q=80&w=600"
-                                            alt="Bruschetta Trio"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600" alt="Stir Fry Lotus Root" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?q=80&w=600" alt="Loaded Nachos" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?q=80&w=600" alt="Bruschetta Trio" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Artisanal Mediterranean Hummus &amp; Fusion Fries</div>
                                 </div>
                             </div>
@@ -1000,15 +983,9 @@
                         <div class="book-sheet" style="z-index: 7;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=600"
-                                            alt="Chicken Kebabs"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?q=80&w=600"
-                                            alt="Tandoori Platter"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?q=80&w=600"
-                                            alt="Spicy Wings"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=600" alt="Chicken Kebabs" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?q=80&w=600" alt="Tandoori Platter" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?q=80&w=600" alt="Spicy Wings" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Flawlessly Charred Tandoori Chicken Tikka</div>
                                 </div>
                             </div>
@@ -1152,15 +1129,9 @@
                         <div class="book-sheet" style="z-index: 6;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1624462966581-bc6d768cbce5?q=80&w=600"
-                                            alt="Garlic Prawns"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=800"
-                                            alt="Fried Coastal Fish"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=600"
-                                            alt="Grilled Pomfret"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1624462966581-bc6d768cbce5?q=80&w=600" alt="Garlic Prawns" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=800" alt="Fried Coastal Fish" width="800" height="800" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=600" alt="Grilled Pomfret" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Exquisite Butter Garlic Sea Prawns &amp; Fish Fry</div>
                                 </div>
                             </div>
@@ -1282,15 +1253,9 @@
                         <div class="book-sheet" style="z-index: 5;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=600"
-                                            alt="Boat Pizza"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=600"
-                                            alt="Grill Sizzler"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600"
-                                            alt="Thai Curry"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=600" alt="Boat Pizza" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=600" alt="Grill Sizzler" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600" alt="Thai Curry" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Custom 12" Handcrafted Boat Pizzas &amp; Sizzlers</div>
                                 </div>
                             </div>
@@ -1435,15 +1400,9 @@
                         <div class="book-sheet" style="z-index: 4;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=600"
-                                            alt="Indian Curries"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?q=80&w=600"
-                                            alt="Butter Chicken"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=600"
-                                            alt="North Indian Meal"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?q=80&w=600" alt="Indian Curries" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?q=80&w=600" alt="Butter Chicken" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=600" alt="North Indian Meal" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Aromatic Indian Curries &amp; Slow Cooked Dal Makhani
                                     </div>
                                 </div>
@@ -1569,14 +1528,9 @@
                         <div class="book-sheet" style="z-index: 3;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=600"
-                                            alt="Claypot Biryani"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="Content%20Images/tandoori_breads.jpg" alt="Tandoori Breads"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=600"
-                                            alt="Wok Noodles"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=600" alt="Claypot Biryani" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="Content%20Images/tandoori_breads.webp" alt="Tandoori Breads" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=600" alt="Wok Noodles" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Seafood Biryani Pots &amp; Butter-Drenched Naan</div>
                                 </div>
                             </div>
@@ -1617,15 +1571,9 @@
                         <div class="book-sheet" style="z-index: 2;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?q=80&w=600"
-                                            alt="Signature Seafood"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=800"
-                                            alt="Bombil Roll"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?q=80&w=600"
-                                            alt="Chicken Skewers"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?q=80&w=600" alt="Signature Seafood" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=800" alt="Bombil Roll" width="800" height="800" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?q=80&w=600" alt="Chicken Skewers" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Sao's Celebrated Signature Sea &amp; Kebab Platters
                                     </div>
                                 </div>
@@ -1708,21 +1656,16 @@
                         <div class="book-sheet" style="z-index: 1;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="Content%20Images/sizzling_brownie.jpg" alt="Sizzling Brownie"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600"
-                                            alt="Belgium Cake"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=600"
-                                            alt="Angoori Rabdi"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="Content%20Images/sizzling_brownie.webp" alt="Sizzling Brownie" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600" alt="Belgium Cake" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=600" alt="Angoori Rabdi" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Artisanal Decadent Chocolate Spheres &amp; Brownies
                                     </div>
                                 </div>
                             </div>
                             <div class="page-side page-back food-cover-back book-cover">
                                 <div class="cover-title-wrap">
-                                    <img src="logos/Logo.png" class="cover-logo" alt="SAO Symbol">
+                                    <img src="logos/Logo.png" alt="SAO Symbol" class="cover-logo" width="692" height="693" loading="lazy">
                                     <h3>FIN</h3>
                                     <p class="cover-subtitle">Thank you for dining with us</p>
                                     <p class="cover-footer">SAO BY THE SEA • GORAI BEACH</p>
@@ -1742,7 +1685,7 @@
                         <div class="book-sheet" style="z-index: 7;">
                             <div class="page-side page-front bar-cover-front book-cover">
                                 <div class="cover-title-wrap">
-                                    <img src="logos/Logo.png" class="cover-logo" alt="SAO Symbol">
+                                    <img src="logos/Logo.png" alt="SAO Symbol" class="cover-logo" width="692" height="693" loading="lazy">
                                     <p class="cover-subtitle">Volume II</p>
                                     <h3>THE BAR<br>DIRECTORY</h3>
                                     <p class="cover-footer">SAO BY THE SEA</p>
@@ -1827,14 +1770,9 @@
                         <div class="book-sheet" style="z-index: 6;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="Content%20Images/chilled_corona.jpg" alt="Chilled Corona"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1569091791842-7cfb64e04797?q=80&w=600"
-                                            alt="Draught Beer"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=600"
-                                            alt="Whiskey Neat"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="Content%20Images/chilled_corona.webp" alt="Chilled Corona" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1569091791842-7cfb64e04797?q=80&w=600" alt="Draught Beer" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=600" alt="Whiskey Neat" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Ice-Cold Local &amp; Imported Hops by the Beach</div>
                                 </div>
                             </div>
@@ -1920,15 +1858,9 @@
                         <div class="book-sheet" style="z-index: 5;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?q=80&w=600"
-                                            alt="Aged Whiskey"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=600"
-                                            alt="Whiskey Glass"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600"
-                                            alt="Malt Bottle"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?q=80&w=600" alt="Aged Whiskey" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=600" alt="Whiskey Glass" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600" alt="Malt Bottle" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Aged Oak Single Malts &amp; Bourbon collections</div>
                                 </div>
                             </div>
@@ -2014,13 +1946,9 @@
                         <div class="book-sheet" style="z-index: 4;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?q=80&w=600"
-                                            alt="Red Wine"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="Content%20Images/gin_tonic.jpg" alt="Gin Tonic"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="Content%20Images/champagne_celebration.jpg" alt="Champagne"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?q=80&w=600" alt="Red Wine" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="Content%20Images/gin_tonic.webp" alt="Gin Tonic" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="Content%20Images/champagne_celebration.webp" alt="Champagne" width="1024" height="1024" loading="lazy"></div>
                                     <div class="collage-caption">Fine Coastal Red/White Wines &amp; Sparkling Brut</div>
                                 </div>
                             </div>
@@ -2100,15 +2028,10 @@
                         <div class="book-sheet" style="z-index: 3;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="Content%20Images/sunset_cocktail.jpg" alt="Signature Sunset Cocktail">
+                                    <div class="collage-img-wrap collage-img-1"><img src="Content%20Images/sunset_cocktail.jpg" alt="Signature Sunset Cocktail" width="1024" height="1024" loading="lazy">
                                     </div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1556881286-fc6915169721?q=80&w=600"
-                                            alt="Cosmopolitan Martini"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1560512823-829485b8bf24?q=80&w=600"
-                                            alt="Shooters Stack"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1556881286-fc6915169721?q=80&w=600" alt="Cosmopolitan Martini" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1560512823-829485b8bf24?q=80&w=600" alt="Shooters Stack" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Artisanal Infused Cocktails &amp; Layered Shooters
                                     </div>
                                 </div>
@@ -2168,14 +2091,9 @@
                         <div class="book-sheet" style="z-index: 2;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img src="Images/insta-1.png"
-                                            alt="Sao Specials"></div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=600"
-                                            alt="Corona Rita"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1536935338788-846bb9981813?q=80&w=600"
-                                            alt="Lavender Gin"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="Images/insta-1.png" alt="Sao Specials" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=600" alt="Corona Rita" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?q=80&w=600" alt="Lavender Gin" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">The Legendary Goblet-Inverted Corona Rita</div>
                                 </div>
                             </div>
@@ -2255,21 +2173,16 @@
                         <div class="book-sheet" style="z-index: 1;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img
-                                            src="Content%20Images/mocktail_cooler.jpg" alt="Tropical Mocktail Cooler">
+                                    <div class="collage-img-wrap collage-img-1"><img src="Content%20Images/mocktail_cooler.jpg" alt="Tropical Mocktail Cooler" width="1024" height="1024" loading="lazy">
                                     </div>
-                                    <div class="collage-img-wrap collage-img-2"><img
-                                            src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?q=80&w=600"
-                                            alt="Nutella Milkshake"></div>
-                                    <div class="collage-img-wrap collage-img-3"><img
-                                            src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?q=80&w=600"
-                                            alt="Fresh Fruit Juice"></div>
+                                    <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?q=80&w=600" alt="Nutella Milkshake" width="600" height="600" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?q=80&w=600" alt="Fresh Fruit Juice" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">Refreshing Beachfront Mint Coolers &amp; Shakes</div>
                                 </div>
                             </div>
                             <div class="page-side page-back bar-cover-back book-cover">
                                 <div class="cover-title-wrap">
-                                    <img src="logos/Logo.png" class="cover-logo" alt="SAO Symbol">
+                                    <img src="logos/Logo.png" alt="SAO Symbol" class="cover-logo" width="692" height="693" loading="lazy">
                                     <h3>SALUD</h3>
                                     <p class="cover-subtitle">Raise a glass by the shore</p>
                                     <p class="cover-footer">SAO BY THE SEA • GORAI BEACH</p>
@@ -2294,9 +2207,7 @@
         <section class="sunset-experience" id="sunset">
             <!-- Full Width Cinematic Background Image -->
             <div class="sunset-bg-wrap">
-                <img src="Content%20Images/Pool-1.jpg"
-                    alt="Cinematic ocean sunset beach dining with glowing lights at SAO by the Sea"
-                    class="sunset-bg-img">
+                <img src="Content%20Images/Pool-1.webp" alt="Cinematic ocean sunset beach dining with glowing lights at SAO by the Sea" class="sunset-bg-img" width="2390" height="1792" loading="lazy">
             </div>
             <div class="sunset-overlay"></div>
 
@@ -2316,9 +2227,7 @@
             <div class="resort-grid">
                 <!-- Left: Full Bleed Room Photographic Banner -->
                 <div class="resort-left reveal reveal-left">
-                    <img src="Content%20Images/Rooms-2.jpg"
-                        alt="Luxury beachfront resort bedroom with private balcony facing the sea at SAO by the Sea"
-                        class="resort-bg-img">
+                    <img src="Content%20Images/Rooms-2.webp" alt="Luxury beachfront resort bedroom with private balcony facing the sea at SAO by the Sea" class="resort-bg-img" width="2390" height="1792" loading="lazy">
                 </div>
 
                 <!-- Right: Amenities & Booking -->
@@ -2441,9 +2350,7 @@
             <div class="dual-grid">
                 <!-- Card A: Corporate Events -->
                 <div class="dual-card card-a reveal reveal-left">
-                    <img src="Content%20Images/corporate_event.jpg"
-                        alt="Beachfront elegant corporate event meeting and dining setup at SAO by the Sea"
-                        class="dual-card-bg">
+                    <img src="Content%20Images/corporate_event.webp" alt="Beachfront elegant corporate event meeting and dining setup at SAO by the Sea" class="dual-card-bg" width="1024" height="1024" loading="lazy">
                     <div class="dual-card-overlay"></div>
                     <div class="dual-card-content">
                         <p class="section-sub">CORPORATE EVENTS</p>
@@ -2457,21 +2364,58 @@
                     </div>
                 </div>
 
-                <!-- Card B: Activities -->
-                <div class="dual-card card-b reveal reveal-right" id="activities">
-                    <video autoplay loop muted playsinline class="dual-card-bg">
-                        <source src="Content%20Videos/Activities.webm" type="video/webm">
-                        Your browser does not support the video tag.
-                    </video>
+                <!-- Card B: Event Decor -->
+                <div class="dual-card card-b reveal reveal-right" id="decor">
+                    <img src="Content%20Event%20Decor/WhatsApp%20Image%202026-06-01%20at%207.03.webp" alt="Beachfront elegant event decor setup at SAO by the Sea" class="dual-card-bg" width="1280" height="960" loading="lazy">
                     <div class="dual-card-overlay"></div>
                     <div class="dual-card-content">
-                        <p class="section-sub">ACTIVITIES</p>
-                        <h2>Play. Compete. Enjoy.</h2>
+                        <p class="section-sub">EVENT DECOR</p>
+                        <h2>Bespoke Coastal Decors</h2>
                         <p class="dual-para">
-                            Unique experiences that
-                            make every visit exciting.
+                            Custom floral styling, elegant lighting
+                            installations, and luxury beachfront decors
+                            tailored for every celebration.
                         </p>
-                        <a href="#booking" class="btn btn-outline dual-btn">EXPLORE ACTIVITIES</a>
+                        <a href="#decor-gallery-section" class="btn btn-outline dual-btn" id="exploreDecorTrigger">EXPLORE DECOR</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- --- EVENT DECOR GALLERY SECTION --- -->
+        <section class="decor-gallery-section" id="decor-gallery-section">
+            <div class="container">
+                <div class="decor-header reveal reveal-up">
+                    <p class="section-sub">THE AESTHETICS REGISTRY</p>
+                    <h2>Event Decor <span class="serif-italic">Gallery.</span></h2>
+                    <p class="decor-lead">A visual journey through our custom styling—floral designs, soft lighting, and tropical accents crafted for coastal celebrations.</p>
+                </div>
+                
+                <div class="decor-grid reveal reveal-up">
+                    <div class="decor-item">
+                        <img src="Content%20Event%20Decor/WhatsApp%20Image%202026-06-01%20at%207.03.webp" alt="Elegant ocean sunset event seating decor" width="1280" height="960" loading="lazy">
+                        <div class="decor-overlay-text">Sunset Table Setting</div>
+                    </div>
+                    <div class="decor-item">
+                        <img src="Content%20Event%20Decor/12.webp" alt="Bespoke wedding floral decor setup" width="960" height="1280" loading="lazy">
+                        <div class="decor-overlay-text">Floral Archway</div>
+                    </div>
+                    <div class="decor-item">
+                        <img src="Content%20Event%20Decor/WhatsApp%20Image%202026-06-01%20at%207.03.19%20PM%20(1).webp" alt="Beachfront luxurious table centerpiece" width="1200" height="1600" loading="lazy">
+                        <div class="decor-overlay-text">Elegant Centerpieces</div>
+                    </div>
+                    <div class="decor-item">
+                        <img src="Content%20Event%20Decor/WhatsApp%20Image%202026-06-01%20at%207.03.19%20PM%20(2).webp" alt="Coastal wedding floral accents" width="960" height="1280" loading="lazy">
+                        <div class="decor-overlay-text">Coastal Floral Accents</div>
+                    </div>
+                    <div class="decor-item">
+                        <img src="Content%20Event%20Decor/WhatsApp%20Image%202026-06-01%20at%207.03.19%20PM%20(3).webp" alt="Tropical theme bar decor" width="960" height="1280" loading="lazy">
+                        <div class="decor-overlay-text">Tropical Theme Decor</div>
+                    </div>
+
+                    <div class="decor-item">
+                        <img src="Content%20Event%20Decor/WhatsApp%20Image%202026-06-01%20at%207.52.39%20PM.webp" alt="Outdoor illuminated pathway decor" width="1200" height="1600" loading="lazy">
+                        <div class="decor-overlay-text">Illuminated Seaside Pathway</div>
                     </div>
                 </div>
             </div>
@@ -2487,31 +2431,25 @@
             <!-- Instagram Horizontal Row -->
             <div class="insta-row reveal reveal-up">
                 <div class="insta-col col-1">
-                    <img src="Content%20Images/IMG_0242.JPG"
-                        alt="Vibrant beachfront lifestyle and ocean moments - SAO by the Sea">
+                    <img src="Content%20Images/IMG_0242.webp" alt="Vibrant beachfront lifestyle and ocean moments - SAO by the Sea" width="600" height="600" loading="lazy">
                 </div>
                 <div class="insta-col col-2">
-                    <img src="Content%20Images/IMG_0243.JPG"
-                        alt="Serene poolside relaxation and gorgeous coastal sky - SAO by the Sea">
+                    <img src="Content%20Images/IMG_0243.webp" alt="Serene poolside relaxation and gorgeous coastal sky - SAO by the Sea" width="600" height="600" loading="lazy">
                 </div>
                 <div class="insta-col col-3">
-                    <img src="Content%20Images/Pool-1.jpg" alt="Beautiful pool view and resort layout - SAO by the Sea">
+                    <img src="Content%20Images/Pool-1.webp" alt="Beautiful pool view and resort layout - SAO by the Sea" width="600" height="600" loading="lazy">
                 </div>
                 <div class="insta-col col-4">
-                    <img src="Content%20Images/IMG_0271.JPG"
-                        alt="Luxury beachfront resort and sea view stays - SAO by the Sea">
+                    <img src="Content%20Images/IMG_0271.webp" alt="Luxury beachfront resort and sea view stays - SAO by the Sea" width="600" height="600" loading="lazy">
                 </div>
                 <div class="insta-col col-5">
-                    <img src="Content%20Images/Bar.jpg"
-                        alt="Exquisite beachfront cocktails at the tropical bar - SAO by the Sea">
+                    <img src="Content%20Images/Bar.webp" alt="Exquisite beachfront cocktails at the tropical bar - SAO by the Sea" width="600" height="600" loading="lazy">
                 </div>
                 <div class="insta-col col-6">
-                    <img src="Content%20Images/DJ.jpg"
-                        alt="Lively beachfront music and high-energy DJ nights - SAO by the Sea">
+                    <img src="Content%20Images/DJ.webp" alt="Lively beachfront music and high-energy DJ nights - SAO by the Sea" width="600" height="600" loading="lazy">
                 </div>
                 <div class="insta-col col-7">
-                    <img src="Content%20Images/AC_Dining.jpg"
-                        alt="Elegant air-conditioned coastal dining lounge - SAO by the Sea">
+                    <img src="Content%20Images/AC_Dining.webp" alt="Elegant air-conditioned coastal dining lounge - SAO by the Sea" width="600" height="600" loading="lazy">
                 </div>
             </div>
 
@@ -2851,7 +2789,7 @@
             <div class="footer-top stagger-parent">
                 <!-- Branding column -->
                 <div class="footer-logo-wrap reveal reveal-up">
-                    <img src="logos/Logo.png" alt="SAO BY THE SEA Logo">
+                    <img src="logos/Logo.png" alt="SAO BY THE SEA Logo" width="692" height="693" loading="lazy">
                     <p>A luxury coastal escape on Gorai Beach, Mumbai. Dine under palm trees, stay in beachside comfort,
                         celebrate premium occasions, and experience unforgettable play by the sea.</p>
                 </div>
@@ -3142,6 +3080,15 @@
                 fill="white" />
         </svg>
     </a>
+
+    <!-- Dynamic Lightbox Modal for Life @ Sao Gallery -->
+    <div class="lightbox-modal" id="lightboxModal" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+        <div class="lightbox-content-wrap">
+            <img src="" alt="Enlarged gallery view" class="lightbox-img" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
 
     <!-- Script File -->
     <script src="script-v2.js"></script>

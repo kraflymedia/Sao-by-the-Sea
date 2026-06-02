@@ -925,4 +925,89 @@ document.addEventListener('DOMContentLoaded', () => {
 
     }
 
+    // ==========================================================================
+    // --- 9. IMMERSIVE LIGHTBOX FOR LIFE @ SAO GALLERY ---
+    // ==========================================================================
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+    const galleryImages = document.querySelectorAll('.insta-col img');
+
+    if (lightboxModal && lightboxImg && lightboxCaption) {
+        
+        const openLightbox = (imgSrc, imgAlt) => {
+            lightboxImg.src = imgSrc;
+            lightboxCaption.textContent = imgAlt || 'SAO BY THE SEA';
+            lightboxModal.style.display = 'flex';
+            void lightboxModal.offsetWidth; // Force reflow
+            lightboxModal.classList.add('active');
+            lightboxModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden'; // Disable scroll
+        };
+
+        const closeLightbox = () => {
+            lightboxModal.classList.remove('active');
+            lightboxModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = ''; // Restore scroll
+            setTimeout(() => {
+                lightboxModal.style.display = 'none';
+                lightboxImg.src = ''; // Clean source to prevent flash
+            }, 300); // Match transition duration
+        };
+
+        // Attach listeners to all images in the Life at Sao section
+        galleryImages.forEach(img => {
+            img.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openLightbox(img.src, img.alt);
+            });
+        });
+
+        // Close lightbox on clicking backdrop
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal) {
+                closeLightbox();
+            }
+        });
+
+        // Close on close button click
+        if (lightboxClose) {
+            lightboxClose.addEventListener('click', (e) => {
+                e.stopPropagation();
+                closeLightbox();
+            });
+        }
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && lightboxModal.classList.contains('active')) {
+                closeLightbox();
+            }
+        });
+    }
+
+    // ==========================================================================
+    // --- 10. EVENT DECOR GALLERY TOGGLE INTERACTION ---
+    // ==========================================================================
+    const decorSection = document.getElementById('decor-gallery-section');
+    const exploreDecorTrigger = document.getElementById('exploreDecorTrigger');
+
+    if (exploreDecorTrigger && decorSection) {
+        exploreDecorTrigger.addEventListener('click', (e) => {
+            e.preventDefault();
+            const isActive = decorSection.classList.toggle('active');
+            
+            if (isActive) {
+                exploreDecorTrigger.textContent = 'CLOSE DECOR';
+                setTimeout(() => {
+                    decorSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 300);
+            } else {
+                exploreDecorTrigger.textContent = 'EXPLORE DECOR';
+                document.getElementById('events').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    }
+
 });
