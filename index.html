@@ -14,12 +14,10 @@
     <!-- Favicon -->
     <link rel="icon" href="logos/Logo.png" type="image/png">
 
-    <!-- Preconnect Google Fonts (Third Party Fallback) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <!-- Local self-hosted fonts -->
-    <link rel="stylesheet" href="fonts.css">
+    <!-- Preload Critical Fonts for Speed -->
+    <link rel="preload" href="fonts/dm-sans-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/cormorant-garamond-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/playfair-display-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- CSS Stylesheet -->
     <link rel="stylesheet" href="styles-v2.css">
@@ -2091,7 +2089,7 @@
                         <div class="book-sheet" style="z-index: 2;">
                             <div class="page-side page-front">
                                 <div class="page-collage">
-                                    <div class="collage-img-wrap collage-img-1"><img src="Images/insta-1.png" alt="Sao Specials" width="1024" height="1024" loading="lazy"></div>
+                                    <div class="collage-img-wrap collage-img-1"><img src="Images/insta-1.webp" alt="Sao Specials" width="800" height="800" loading="lazy"></div>
                                     <div class="collage-img-wrap collage-img-2"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=600" alt="Corona Rita" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-img-wrap collage-img-3"><img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?q=80&w=600" alt="Lavender Gin" width="600" height="600" loading="lazy"></div>
                                     <div class="collage-caption">The Legendary Goblet-Inverted Corona Rita</div>
@@ -2207,7 +2205,7 @@
         <section class="sunset-experience" id="sunset">
             <!-- Full Width Cinematic Background Image -->
             <div class="sunset-bg-wrap">
-                <img src="Content%20Images/Pool-1.webp" alt="Cinematic ocean sunset beach dining with glowing lights at SAO by the Sea" class="sunset-bg-img" width="2390" height="1792" loading="lazy">
+                <img src="Content%20Images/Pool-1-landscape.webp" alt="Cinematic ocean sunset beach dining with glowing lights at SAO by the Sea" class="sunset-bg-img" width="1600" height="1199" loading="lazy">
             </div>
             <div class="sunset-overlay"></div>
 
@@ -2227,7 +2225,7 @@
             <div class="resort-grid">
                 <!-- Left: Full Bleed Room Photographic Banner -->
                 <div class="resort-left reveal reveal-left">
-                    <img src="Content%20Images/Rooms-2.webp" alt="Luxury beachfront resort bedroom with private balcony facing the sea at SAO by the Sea" class="resort-bg-img" width="2390" height="1792" loading="lazy">
+                    <img src="Content%20Images/Rooms-2.webp" alt="Luxury beachfront resort bedroom with private balcony facing the sea at SAO by the Sea" class="resort-bg-img" width="1600" height="1199" loading="lazy">
                 </div>
 
                 <!-- Right: Amenities & Booking -->
