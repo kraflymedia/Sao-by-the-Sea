@@ -4,42 +4,42 @@ document.addEventListener('DOMContentLoaded', () => {
     // Enforces exactly 10 digits and blocks fake sequences or repeating series to prevent misinformation.
     const isValidPhoneNumber = (phoneStr) => {
         let digits = phoneStr.replace(/\D/g, ''); // Strip non-digit characters
-        
+
         // Strip country code prefix '91' if it's 12 digits
         if (digits.length === 12 && digits.startsWith('91')) {
             digits = digits.substring(2);
         }
-        
+
         if (digits.length !== 10) {
             return { valid: false, reason: "Phone number must be exactly 10 digits." };
         }
-        
+
         // Block dummy sequences and repeating series
         const blockedSequences = [
-            "1234567890", "0123456789", 
+            "1234567890", "0123456789",
             "9876543210", "0987654321",
-            "1111111111", "2222222222", 
-            "3333333333", "4444444444", 
-            "5555555555", "6666666666", 
-            "7777777777", "8888888888", 
+            "1111111111", "2222222222",
+            "3333333333", "4444444444",
+            "5555555555", "6666666666",
+            "7777777777", "8888888888",
             "9999999999", "0000000000"
         ];
-        
+
         if (blockedSequences.includes(digits)) {
             return { valid: false, reason: "Please enter a valid, active phone number." };
         }
-        
+
         const isAllSame = /^(\d)\1{9}$/.test(digits);
         if (isAllSame) {
             return { valid: false, reason: "Please enter a valid, active phone number." };
         }
-        
+
         return { valid: true, digits: digits };
     };
 
     // --- 1. DYNAMIC HEADER STATES ON SCROLL ---
     const header = document.getElementById('header');
-    
+
     let isScrolled = false;
     const handleScroll = () => {
         const shouldBeScrolled = window.scrollY > 50;
@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     };
-    
+
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll(); // Initial check on load
 
@@ -62,11 +62,11 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 2. FULLSCREEN MOBILE NAV MENU ---
     const menuToggle = document.getElementById('menuToggle');
     const fullscreenNav = document.getElementById('fullscreenNav');
-    
+
     const toggleMenu = () => {
         const isActive = menuToggle.classList.toggle('active');
         fullscreenNav.classList.toggle('active');
-        
+
         if (isActive) {
             fullscreenNav.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden'; // Stop background scrolling
@@ -75,24 +75,24 @@ document.addEventListener('DOMContentLoaded', () => {
             document.body.style.overflow = ''; // Resume scrolling
         }
     };
-    
+
     menuToggle.addEventListener('click', toggleMenu);
-    
+
     // Close the menu when clicking on the semi-transparent backdrop overlay
     fullscreenNav.addEventListener('click', (e) => {
         if (e.target === fullscreenNav) {
             toggleMenu();
         }
     });
-    
+
     // Allow closing the menu when clicking on nav links
-    window.toggleMenu = toggleMenu; 
+    window.toggleMenu = toggleMenu;
 
 
     // --- 3. OPTIMIZED SCROLL-TRIGGERED REVEAL SYSTEM ---
     // Emulates premium fluid GSAP reveals using native Intersection Observer
     const revealElements = document.querySelectorAll('.reveal');
-    
+
     const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
         threshold: 0.05,
         rootMargin: '0px 0px -40px 0px' // Trigger slightly before element is in full view
     });
-    
+
     revealElements.forEach(el => {
         revealObserver.observe(el);
     });
@@ -123,10 +123,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const yyyy = today.getFullYear();
         let mm = today.getMonth() + 1; // Months start at 0
         let dd = today.getDate();
-        
+
         if (mm < 10) mm = '0' + mm;
         if (dd < 10) dd = '0' + dd;
-        
+
         const formattedToday = `${yyyy}-${mm}-${dd}`;
         bookingDateInput.min = formattedToday;
     }
@@ -135,31 +135,31 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 6. PREMIUM BOOKING FORM HANDLING & MODAL ---
     const bookingForm = document.getElementById('bookingForm');
     const successModal = document.getElementById('bookingSuccessModal');
-    
+
     const openModal = () => {
         successModal.classList.add('active');
         successModal.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
     };
-    
+
     const closeModal = () => {
         successModal.classList.remove('active');
         successModal.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
     };
-    
+
     // Make modal close action globally available
     window.closeModal = closeModal;
-    
+
     bookingForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        
+
         // Collect form data values
         const name = document.getElementById('bookingName').value.trim();
         const phone = document.getElementById('bookingPhone').value.trim();
         const experience = document.getElementById('bookingExperience').value;
         const date = document.getElementById('bookingDate').value;
-        
+
         // Perform clean validation
         if (!name || !phone || !experience || !date) {
             alert('Please fill in all required fields to reserve your experience.');
@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
             alert(phoneValidation.reason);
             return;
         }
-        
+
         // Map category IDs to descriptive text
         const expLabels = {
             dine: "Book a Table (Dining)",
@@ -184,22 +184,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Construct text message
         const message = `*SAO BY THE SEA - RESERVATION INQUIRY*\n` +
-                        `--------------------------------------\n` +
-                        `👤 *Name:* ${name}\n` +
-                        `📱 *Phone:* ${phoneValidation.digits}\n` +
-                        `✨ *Experience:* ${friendlyExp}\n` +
-                        `📅 *Date:* ${date}\n` +
-                        `--------------------------------------\n` +
-                        `_Request sent from SAO website_`;
+            `--------------------------------------\n` +
+            `👤 *Name:* ${name}\n` +
+            `📱 *Phone:* ${phoneValidation.digits}\n` +
+            `✨ *Experience:* ${friendlyExp}\n` +
+            `📅 *Date:* ${date}\n` +
+            `--------------------------------------\n` +
+            `_Request sent from SAO website_`;
 
         const encodedMessage = encodeURIComponent(message);
         const waUrl = `https://wa.me/917400197371?text=${encodedMessage}`;
-        
+
         console.log('Sending reservation data via WhatsApp to +91 74001 97371:', { name, phone: phoneValidation.digits, friendlyExp, date });
-        
+
         // Reset form
         bookingForm.reset();
-        
+
         // Open WhatsApp in new tab
         window.open(waUrl, '_blank');
 
@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
-    
+
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && successModal && successModal.classList.contains('active')) {
             closeModal();
@@ -243,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 d.setAttribute('aria-hidden', 'true');
             }
         });
-        
+
         drawer.classList.add('active');
         drawer.setAttribute('aria-hidden', 'false');
         if (drawerOverlay) {
@@ -338,18 +338,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Construct text message
             const message = `*SAO BY THE SEA - EVENTS INQUIRY*\n` +
-                            `--------------------------------------\n` +
-                            `👤 *Name:* ${name}\n` +
-                            `📱 *Phone:* ${phoneValidation.digits}\n` +
-                            `📅 *Event Date:* ${date}\n` +
-                            `🎉 *Event Type:* ${type}\n` +
-                            `👥 *Est. Guests:* ${guests}\n` +
-                            `--------------------------------------\n` +
-                            `_Request sent from SAO website_`;
+                `--------------------------------------\n` +
+                `👤 *Name:* ${name}\n` +
+                `📱 *Phone:* ${phoneValidation.digits}\n` +
+                `📅 *Event Date:* ${date}\n` +
+                `🎉 *Event Type:* ${type}\n` +
+                `👥 *Est. Guests:* ${guests}\n` +
+                `--------------------------------------\n` +
+                `_Request sent from SAO website_`;
 
             const encodedMessage = encodeURIComponent(message);
             const waUrl = `https://wa.me/${EVENTS_WHATSAPP_NUMBER}?text=${encodedMessage}`;
-            
+
             // Reset & Close
             whatsappEventsForm.reset();
             closeAllDrawers();
@@ -384,18 +384,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Construct text message
             const message = `*SAO BY THE SEA - TABLE RESERVATION*\n` +
-                            `--------------------------------------\n` +
-                            `👤 *Name:* ${name}\n` +
-                            `📱 *Phone:* ${phoneValidation.digits}\n` +
-                            `📅 *Date:* ${date}\n` +
-                            `⏰ *Time:* ${time}\n` +
-                            `👥 *Guests:* ${guests}\n` +
-                            `--------------------------------------\n` +
-                            `_Request sent from SAO website_`;
+                `--------------------------------------\n` +
+                `👤 *Name:* ${name}\n` +
+                `📱 *Phone:* ${phoneValidation.digits}\n` +
+                `📅 *Date:* ${date}\n` +
+                `⏰ *Time:* ${time}\n` +
+                `👥 *Guests:* ${guests}\n` +
+                `--------------------------------------\n` +
+                `_Request sent from SAO website_`;
 
             const encodedMessage = encodeURIComponent(message);
             const waUrl = `https://wa.me/${TABLE_WHATSAPP_NUMBER}?text=${encodedMessage}`;
-            
+
             // Reset & Close
             whatsappTableForm.reset();
             closeAllDrawers();
@@ -431,19 +431,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Construct text message
             const message = `*SAO BY THE SEA - ROOM RESERVATION*\n` +
-                            `--------------------------------------\n` +
-                            `👤 *Name:* ${name}\n` +
-                            `📱 *Phone:* ${phoneValidation.digits}\n` +
-                            `📅 *Check-In:* ${checkin}\n` +
-                            `📅 *Check-Out:* ${checkout}\n` +
-                            `🏡 *Room Type:* ${type}\n` +
-                            `👥 *Guests:* ${guests}\n` +
-                            `--------------------------------------\n` +
-                            `_Request sent from SAO website_`;
+                `--------------------------------------\n` +
+                `👤 *Name:* ${name}\n` +
+                `📱 *Phone:* ${phoneValidation.digits}\n` +
+                `📅 *Check-In:* ${checkin}\n` +
+                `📅 *Check-Out:* ${checkout}\n` +
+                `🏡 *Room Type:* ${type}\n` +
+                `👥 *Guests:* ${guests}\n` +
+                `--------------------------------------\n` +
+                `_Request sent from SAO website_`;
 
             const encodedMessage = encodeURIComponent(message);
             const waUrl = `https://wa.me/${ROOM_WHATSAPP_NUMBER}?text=${encodedMessage}`;
-            
+
             // Reset & Close
             whatsappRoomForm.reset();
             closeAllDrawers();
@@ -475,7 +475,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const bookViewport = document.querySelector('.book-viewport');
 
     if (viewMenuTrigger && menuBookSection) {
-        
+
         // Define Books Registry State
         const books = {
             food: {
@@ -491,7 +491,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 name: "Bar Directory"
             }
         };
-        
+
         let activeBookKey = 'food';
         let isBookFlipping = false;
         const MOBILE_BOOK_FLIP_MS = 520;
@@ -612,7 +612,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const toSource = getMobilePageSource(book, toIndex);
 
             setBookNavLocked(true);
-            
+
             if (direction > 0) {
                 // Forward turn: target page (toSource) underneath, current page (fromSource) on front of turning leaf
                 mountMobilePage(under, toSource);
@@ -624,7 +624,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (leafBack) mountMobilePage(leafBack, toSource);
                 leafFront.innerHTML = '';
             }
-            
+
             leaf.classList.remove('is-turning', 'is-turning-from-back');
             stage.classList.add('is-animating');
 
@@ -674,13 +674,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const updateBookControls = () => {
             const book = books[activeBookKey];
-            
+
             // Prev button disabled on closed cover
             bookPrevBtn.disabled = (book.currentIndex === 0);
-            
+
             // Next button disabled on back cover
             bookNextBtn.disabled = (book.currentIndex === book.sheets.length);
-            
+
             // Update Page Indicator
             bookPageIndicator.textContent = `Page ${book.currentIndex + 1} of ${book.sheets.length + 1}`;
 
@@ -768,13 +768,13 @@ document.addEventListener('DOMContentLoaded', () => {
         viewMenuTrigger.addEventListener('click', (e) => {
             e.preventDefault();
             const isActive = menuBookSection.classList.toggle('active');
-            
+
             if (isActive) {
                 viewMenuTrigger.textContent = 'CLOSE MENU';
                 setTimeout(() => {
                     menuBookSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }, 300);
-                
+
                 // Exquisite wow effect: auto-open the book cover after scroll finishes
                 setTimeout(() => {
                     const book = books[activeBookKey];
@@ -804,10 +804,10 @@ document.addEventListener('DOMContentLoaded', () => {
         // BOOK TAB SELECTION TRIGGER
         const switchBook = (key) => {
             if (activeBookKey === key) return;
-            
+
             // Reset active book cover closed
             resetBook(activeBookKey);
-            
+
             // Toggle active tabs styling
             if (key === 'food') {
                 foodTabBtn.classList.add('active');
@@ -824,12 +824,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 drinksBook.classList.add('active-book');
                 foodBook.classList.remove('active-book');
             }
-            
+
             // Set new active key and update
             activeBookKey = key;
             updateZIndices(activeBookKey);
             updateBookControls();
-            
+
             // Smoothly auto-open the new book cover as well!
             setTimeout(() => {
                 const book = books[activeBookKey];
@@ -942,7 +942,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const galleryImages = document.querySelectorAll('.insta-col img');
 
     if (lightboxModal && lightboxImg && lightboxCaption) {
-        
+
         const openLightbox = (imgSrc, imgAlt) => {
             lightboxImg.src = imgSrc;
             lightboxCaption.textContent = imgAlt || 'SAO BY THE SEA';
@@ -1007,7 +1007,7 @@ document.addEventListener('DOMContentLoaded', () => {
         exploreDecorTrigger.addEventListener('click', (e) => {
             e.preventDefault();
             const isActive = decorSection.classList.toggle('active');
-            
+
             if (isActive) {
                 exploreDecorTrigger.textContent = 'CLOSE DECOR';
                 setTimeout(() => {
