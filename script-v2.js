@@ -40,15 +40,22 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 1. DYNAMIC HEADER STATES ON SCROLL ---
     const header = document.getElementById('header');
     
+    let isScrolled = false;
     const handleScroll = () => {
-        if (window.scrollY > 50) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
+        const shouldBeScrolled = window.scrollY > 50;
+        if (shouldBeScrolled !== isScrolled) {
+            isScrolled = shouldBeScrolled;
+            requestAnimationFrame(() => {
+                if (isScrolled) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
         }
     };
     
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll(); // Initial check on load
 
 
@@ -647,13 +654,13 @@ document.addEventListener('DOMContentLoaded', () => {
             };
 
             if (direction > 0) {
-                void leaf.offsetWidth;
                 requestAnimationFrame(() => {
-                    leaf.classList.add('is-turning');
+                    requestAnimationFrame(() => {
+                        leaf.classList.add('is-turning');
+                    });
                 });
             } else {
                 leaf.classList.add('is-turning-from-back');
-                void leaf.offsetWidth;
                 requestAnimationFrame(() => {
                     requestAnimationFrame(() => {
                         leaf.classList.remove('is-turning-from-back');
@@ -940,8 +947,11 @@ document.addEventListener('DOMContentLoaded', () => {
             lightboxImg.src = imgSrc;
             lightboxCaption.textContent = imgAlt || 'SAO BY THE SEA';
             lightboxModal.style.display = 'flex';
-            void lightboxModal.offsetWidth; // Force reflow
-            lightboxModal.classList.add('active');
+            requestAnimationFrame(() => {
+                requestAnimationFrame(() => {
+                    lightboxModal.classList.add('active');
+                });
+            });
             lightboxModal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden'; // Disable scroll
         };
