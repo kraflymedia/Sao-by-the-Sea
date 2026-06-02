@@ -2067,14 +2067,14 @@ p.lead {
         rgba(7, 59, 82, 0) 100%);
 }
 
-/* Card B Gradient: Coppery Sand-Brown left-to-right fade, solid and fading smoothly into the right image earlier */
+/* Card B Gradient: Navy left-to-right fade, solid and fading smoothly into the right image earlier (matching other folds) */
 .card-b .dual-card-overlay {
     background: linear-gradient(90deg, 
-        rgba(84, 63, 50, 1) 0%, 
-        rgba(84, 63, 50, 1) 30%, 
-        rgba(84, 63, 50, 0.8) 37%, 
-        rgba(84, 63, 50, 0) 55%,
-        rgba(84, 63, 50, 0) 100%);
+        rgba(7, 59, 82, 1) 0%, 
+        rgba(7, 59, 82, 1) 30%, 
+        rgba(7, 59, 82, 0.8) 37%, 
+        rgba(7, 59, 82, 0) 55%,
+        rgba(7, 59, 82, 0) 100%);
 }
 
 .dual-card-content {
@@ -2134,7 +2134,7 @@ p.lead {
 
 .card-b .dual-btn:hover {
     background-color: var(--white) !important;
-    color: #543F32 !important;
+    color: var(--secondary) !important;
     border-color: var(--white) !important;
     transform: translateY(-2px);
 }
@@ -2161,9 +2161,9 @@ p.lead {
 
     .card-b .dual-card-overlay {
         background: linear-gradient(180deg, 
-            rgba(84, 63, 50, 0.9) 0%, 
-            rgba(84, 63, 50, 0.85) 65%, 
-            rgba(84, 63, 50, 0.3) 100%);
+            rgba(7, 59, 82, 0.9) 0%, 
+            rgba(7, 59, 82, 0.85) 65%, 
+            rgba(7, 59, 82, 0.3) 100%);
     }
 }
 
