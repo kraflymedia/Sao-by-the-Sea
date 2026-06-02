@@ -1868,8 +1868,8 @@ p.lead {
 
 /* Horizontal amenities layout as in mockup */
 .resort-amenities {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 2.2rem;
     margin-bottom: 4rem;
     max-width: 500px;
