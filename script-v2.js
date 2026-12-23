@@ -193,9 +193,9 @@ document.addEventListener('DOMContentLoaded', () => {
             `_Request sent from SAO website_`;
 
         const encodedMessage = encodeURIComponent(message);
-        const waUrl = `https://wa.me/917400197371?text=${encodedMessage}`;
+        const waUrl = `https://wa.me/917400190585?text=${encodedMessage}`;
 
-        console.log('Sending reservation data via WhatsApp to +91 74001 97371:', { name, phone: phoneValidation.digits, friendlyExp, date });
+        console.log('Sending reservation data via WhatsApp to +91 74001 90585:', { name, phone: phoneValidation.digits, friendlyExp, date });
 
         // Reset form
         bookingForm.reset();
@@ -309,7 +309,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Configurable WhatsApp Contact Numbers
     // Format: Country Code + Number (No spaces, plus signs, or leading zeroes)
-    const EVENTS_WHATSAPP_NUMBER = '917400197371'; // Events and Plan Your Visit Form
+    const EVENTS_WHATSAPP_NUMBER = '917400190585'; // Events and Plan Your Visit Form
     const TABLE_WHATSAPP_NUMBER = '918976757666';  // Table Reservations
     const ROOM_WHATSAPP_NUMBER = '917900112578';   // Room Booking / Stay Stays
 
